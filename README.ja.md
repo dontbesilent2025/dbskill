@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.9.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** `/dbs-goal-hold`（目標を守る）を追加しました。`/dbs-goal` と対になり、作業中に Agent が難しさを理由に目標を小さくする、行き詰まって止まる、技術的な判断をあなたに戻すときに、目標カードと照らし合わせて修正します。
+**今回の更新：** `/dbs-goal-hold`（目標を守る）の例を、アプリの逆解析から動画の切り抜きと 3D サイト制作に差し替え、モデルの安全フィルターに誤って止められる可能性を減らしました。
 
 ## dbskill とは
 

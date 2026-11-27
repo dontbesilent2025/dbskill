@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.9.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** Added `/dbs-goal-hold` (Hold the Goal), a companion to `/dbs-goal`: when the Agent shrinks the goal because it got hard, stops at a blocked path, or hands technical decisions back to you mid-task, it checks the work against the goal card and corrects course.
+**This update:** The examples in `/dbs-goal-hold` (Hold the Goal) now use video clipping and building a 3D website instead of reverse-engineering an app, making it less likely to be wrongly blocked by model safety filters.
 
 ## What dbskill is
 
