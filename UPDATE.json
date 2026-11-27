@@ -1,5 +1,5 @@
 {
-  "version": "3.8.0",
-  "notice": "安装 Skill 时可自动同步到 Antigravity 的全局目录，供各工作区调用。",
+  "version": "3.9.0",
+  "notice": "新增「守住目标」，和「定义目标」配套：Agent 执行中嫌难换小目标、遇阻停手或把技术决策甩给你时，对照目标卡纠正。",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
