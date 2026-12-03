@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.10.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.10.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** `/dbs-skill-maker` は、標準解の調査の深さを選ばせるために立ち止まらなくなりました。Agent が条件に沿って自分で決め、理由をプランに書きます。プランへの返信で深さの変更を求めることもできます。
+**今回の更新：** `/dbs-skill-maker` のプラン用テンプレートに標準解の調査の深さと理由を書く行を追加し、省略条件の書き方を 3 か所でそろえ、新規作成では検証のみ、改善では変更前後を比較することを説明文に明記しました。
 
 ## dbskill とは
 

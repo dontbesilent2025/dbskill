@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.10.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.10.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-skill-maker`가 표준 답안 조사 깊이를 고르라고 따로 멈추지 않습니다. Agent 가 조건에 따라 직접 정하고 그 이유를 계획에 적으며, 계획에 답할 때 깊이를 바꿔 달라고 할 수 있습니다.
+**이번 업데이트:** `/dbs-skill-maker`의 계획 템플릿에 표준 답안 조사 깊이와 이유를 적는 줄을 추가하고, 건너뛰기 조건의 표현을 세 곳에서 통일했으며, 새로 만들 때는 검증만 하고 개선할 때 변경 전후를 비교한다는 점을 설명에 밝혔습니다.
 
 ## dbskill 이란
 

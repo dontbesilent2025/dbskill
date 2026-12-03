@@ -1,5 +1,5 @@
 {
-  "version": "3.10.0",
-  "notice": "「Skill 制作与改进」不再单独停下来让你选标准答案深度，改由 Agent 按条件自己定并在方案里写明理由；你仍可在回复方案时要求换深度。",
+  "version": "3.10.1",
+  "notice": "「Skill 制作与改进」的方案模板补上标准答案深度和理由一栏，跳过条件三处写法统一，简介写清新建时只做验证、改进时才对比前后。",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

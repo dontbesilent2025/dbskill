@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.10.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.10.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** `/dbs-skill-maker` no longer stops to ask how deep the standard-answer research should go. The Agent now decides by set conditions and states the reason in the plan; you can still ask for a different depth when you reply to the plan.
+**This update:** The plan template in `/dbs-skill-maker` now has a line for the standard-answer depth and its reason, the skip conditions read the same in all three places, and the description states that new Skills are verified while improvements are compared before and after.
 
 ## What dbskill is
 
