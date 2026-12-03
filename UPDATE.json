@@ -1,5 +1,5 @@
 {
-  "version": "3.9.1",
-  "notice": "「守住目标」的示例换成剪切片和做 3D 网站，不再用逆向 App 举例，减少被模型安全机制误拦的可能。",
+  "version": "3.10.0",
+  "notice": "「Skill 制作与改进」不再单独停下来让你选标准答案深度，改由 Agent 按条件自己定并在方案里写明理由；你仍可在回复方案时要求换深度。",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
