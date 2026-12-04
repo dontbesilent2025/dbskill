@@ -45,7 +45,7 @@ jobs:
           python3 tools/test-skill-handoff.py
           python3 tools/check-numbered-prompts.py .
           python3 tools/test-numbered-prompts.py
-          python3 skills/dbs-human-dispatch/scripts/test_dispatch.py
+          python3 skills/dbs-team-drive/scripts/test_team_drive.py
 
       - name: Verify release version and update contract
         run: |

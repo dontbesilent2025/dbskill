@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.11.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-skill-maker`의 계획 템플릿에 표준 답안 조사 깊이와 이유를 적는 줄을 추가하고, 건너뛰기 조건의 표현을 세 곳에서 통일했으며, 새로 만들 때는 검증만 하고 개선할 때 변경 전후를 비교한다는 점을 설명에 밝혔습니다.
+**이번 업데이트:** `/dbs-team-drive`(팀 공유 드라이브)를 추가했습니다. 팀원과 정보 출처를 단계별로 확인하고, 업무 내용만 걸러 하나의 공유 폴더에 모으며, Feishu만 쓰는 팀원의 내용은 상시 켜진 컴퓨터가 정기적으로 가져오고, 팀 전체 할 일 목록도 만듭니다. `/dbs-human-dispatch`는 종료되었으며 업데이트 시 이전 입구를 정리합니다.
 
 ## dbskill 이란
 
@@ -179,7 +179,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | --- | --- |
 | [`/dbs-knowledge`](skills/dbs-knowledge/SKILL.md) | 로컬 폴더를 Agent 가 찾고, 수록하고, 유지할 수 있는 지식 베이스로 만듭니다 |
 | [`/dbs-content-system`](skills/dbs-content-system/SKILL.md) | 기존 원고 묶음을 나누고 재사용할 수 있는 콘텐츠 자료 저장소로 정리합니다 |
-| [`/dbs-human-dispatch`](skills/dbs-human-dispatch/SKILL.md) | 직원이나 협업자에게 업무를 맡기고, 진행 상황을 확인하고 결과를 검수합니다 |
+| [`/dbs-team-drive`](skills/dbs-team-drive/SKILL.md) | 팀의 정보 출처를 단계별로 정리하고, 업무 내용만 걸러 공유 드라이브에 모으며, 팀 전체 할 일 목록을 함께 만듭니다 |
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 새 Skill 을 만들거나 기존 Skill 을 개선합니다 |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Skill 을 여러 Agent 에 설치하고 중복된 진입점을 정리합니다 |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Agent 가 컴퓨터에서 웹페이지와 데스크톱 앱을 조작하게 합니다. 가능하면 백그라운드에서 진행해 마우스를 빼앗지 않고, 도구가 없으면 먼저 설명한 뒤 설치를 안내하며, 결제, 삭제, 전송 전에는 멈추고 확인을 받습니다 |

@@ -21,7 +21,7 @@ dbs-speak-human
 dbs-wechat-html
 dbs-install-skill
 dbs-skill-maker
-dbs-human-dispatch
+dbs-team-drive
 dbs-save
 dbs-restore
 dbs-report

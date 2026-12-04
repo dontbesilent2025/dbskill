@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | 繁體中文
 
-[![Version](https://img.shields.io/badge/version-3.11.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**本次更新：** 「Skill 製作與改進」的方案範本補上標準答案深度和理由一欄，跳過條件三處寫法統一，簡介寫清新建時只做驗證、改進時才對比前後。
+**本次更新：** 新增「團隊共享盤」`/dbs-team-drive`：分輪問清團隊成員和資訊來源，過濾出工作內容匯進一個共享資料夾，只用飛書的同事由常開的電腦定時拉取，並附一份全隊共用的待辦。原「協作任務派發」`/dbs-human-dispatch` 已下線，更新時會清理舊入口。
 
 ## dbskill 是什麼
 
@@ -179,7 +179,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | --- | --- |
 | [`/dbs-knowledge`](skills/dbs-knowledge/SKILL.md) | 把本機資料夾建成 Agent 能查找、收錄和維護的知識庫 |
 | [`/dbs-content-system`](skills/dbs-content-system/SKILL.md) | 把一批舊文稿整理成可以拆分、重複使用的內容資料庫 |
-| [`/dbs-human-dispatch`](skills/dbs-human-dispatch/SKILL.md) | 把任務派給員工或協作者，追蹤進度並驗收結果 |
+| [`/dbs-team-drive`](skills/dbs-team-drive/SKILL.md) | 分輪盤點團隊資訊來源，過濾後匯進共享盤，並附全隊待辦 |
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 製作新的 Skill，或改進已有的 Skill |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | 把 Skill 安裝到多個 Agent，並清理重複的入口 |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | 讓 Agent 在電腦上操作網頁和桌面 App，盡量在背景進行、不搶滑鼠；缺工具時先說明再引導安裝，付款、刪除、傳送前停下等你確認 |

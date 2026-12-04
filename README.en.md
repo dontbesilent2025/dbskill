@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.11.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** The plan template in `/dbs-skill-maker` now has a line for the standard-answer depth and its reason, the skip conditions read the same in all three places, and the description states that new Skills are verified while improvements are compared before and after.
+**This update:** New `/dbs-team-drive` (team shared drive): it asks about your team members and information sources step by step, filters work content into one shared folder, pulls Feishu content for teammates who only use Feishu, and adds a team-wide to-do list. `/dbs-human-dispatch` has been retired; updating removes its old entry.
 
 ## What dbskill is
 
@@ -179,7 +179,7 @@ When a text sounds "too AI", first decide who will read it, then pick the Skill:
 | --- | --- |
 | [`/dbs-knowledge`](skills/dbs-knowledge/SKILL.md) | Turns a local folder into a knowledge base an Agent can search, add to, and maintain |
 | [`/dbs-content-system`](skills/dbs-content-system/SKILL.md) | Organizes a batch of old drafts into a content library you can split and reuse |
-| [`/dbs-human-dispatch`](skills/dbs-human-dispatch/SKILL.md) | Assigns tasks to employees or collaborators, follows up on progress, and checks the results |
+| [`/dbs-team-drive`](skills/dbs-team-drive/SKILL.md) | Inventories where your team's information lives, filters work content into a shared drive, and adds a team-wide to-do list |
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | Makes a new Skill or improves an existing one |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Installs Skills into multiple Agents and cleans up duplicate entries |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Lets an Agent operate web pages and desktop apps on your computer, in the background where possible without taking over your mouse; explains and guides installation when a tool is missing, and stops for your confirmation before paying, deleting, or sending |

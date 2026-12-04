@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbs-team-drive（团队共享盘）"
+  short_description: "分轮盘点团队信息来源，过滤后汇进共享文件夹，飞书同事定时拉取，并带全队待办"
+  default_prompt: "使用 $dbs-team-drive，一步步问清团队成员和信息来源，搭一个过滤后汇总工作内容的共享盘，并接上团队待办。"

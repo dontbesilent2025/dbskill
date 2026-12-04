@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.11.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** `/dbs-skill-maker` のプラン用テンプレートに標準解の調査の深さと理由を書く行を追加し、省略条件の書き方を 3 か所でそろえ、新規作成では検証のみ、改善では変更前後を比較することを説明文に明記しました。
+**今回の更新：** `/dbs-team-drive`（チーム共有ドライブ）を追加しました。メンバーと情報源を順に確認し、業務内容だけを一つの共有フォルダに集め、Feishu だけを使うメンバーの内容は常時稼働の PC が定期的に取り込み、チーム共通の ToDo も用意します。`/dbs-human-dispatch` は廃止し、更新時に古い入口を削除します。
 
 ## dbskill とは
 
@@ -179,7 +179,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | --- | --- |
 | [`/dbs-knowledge`](skills/dbs-knowledge/SKILL.md) | ローカルフォルダを、Agent が検索、追加、管理できるナレッジベースにする |
 | [`/dbs-content-system`](skills/dbs-content-system/SKILL.md) | 過去の原稿をまとめて、分割や再利用ができるコンテンツ資料庫に整理する |
-| [`/dbs-human-dispatch`](skills/dbs-human-dispatch/SKILL.md) | 社員や協力者に仕事を依頼し、進捗を追って成果を確認する |
+| [`/dbs-team-drive`](skills/dbs-team-drive/SKILL.md) | チームの情報源を順に洗い出し、業務内容だけを共有ドライブに集め、チーム全体のToDoも用意する |
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 新しい Skill を作る、または既存の Skill を改善する |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Skill を複数の Agent にインストールし、重複した入口を整理する |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Agent にパソコン上のウェブページやデスクトップアプリを操作させる。できるだけバックグラウンドで行い、マウスを奪わない。ツールがなければ説明してからインストールを案内し、支払い、削除、送信の前に止まって確認を求める |

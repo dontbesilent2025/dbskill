@@ -40,6 +40,14 @@
         "d0d20b04030b27292800c1e6b6a3f461f5c5c700016045b5e7a1f94f7331c859",
         "e8638805492b112eac9ff6794b867c8dd9d63bdb48e871159473f9b4c165d302"
       ]
+    },
+    {
+      "name": "dbs-human-dispatch",
+      "sha256": [
+        "4edcadd060e6335e60e7154695f5e5b68ddd9502ba43092c06bb88be434da06d",
+        "55ee3012c36933c51e1a3c95531be5f8a334c423651b341c821d7d42b0b7c2a3",
+        "5d992146b5e5376d6de2c5c0ca3341df684954c36dbd2faad94f19da7dd5a358"
+      ]
     }
   ]
 }

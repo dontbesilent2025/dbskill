@@ -1,5 +1,5 @@
 {
-  "version": "3.11.0",
-  "notice": "电脑操作遇到要登录的网页，可用 ego 浏览器导入的 Dia、Chrome 等登录状态在后台操作，不抢鼠标",
+  "version": "4.0.0",
+  "notice": "新增「团队共享盘」：分轮问清团队的信息来源，过滤后汇进共享文件夹并带全队待办，替代原「协作任务派发」",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
