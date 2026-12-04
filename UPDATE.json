@@ -1,5 +1,5 @@
 {
-  "version": "3.10.1",
-  "notice": "「Skill 制作与改进」的方案模板补上标准答案深度和理由一栏，跳过条件三处写法统一，简介写清新建时只做验证、改进时才对比前后。",
+  "version": "3.11.0",
+  "notice": "电脑操作遇到要登录的网页，可用 ego 浏览器导入的 Dia、Chrome 等登录状态在后台操作，不抢鼠标",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
