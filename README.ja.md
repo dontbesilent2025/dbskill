@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.1.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | コマンド | 用途 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | プラットフォームのリンクから作品データと音声の文字起こしを取得する。外部サービスの認証情報が必要 |
+| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | プラットフォームのリンクから作品データと音声の文字起こしを取得する。自分の Douyin 作品は公式 Douyin CLI で無料取得でき、それ以外は外部サービスの認証情報が必要 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | ローカル動画をチャプターに分け、編集ソフトに読み込めるナビゲーションバーを作る |
 
 ### 行動、学習、意思決定

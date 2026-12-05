@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
-  "notice": "新增「团队共享盘」：分轮问清团队的信息来源，过滤后汇进共享文件夹并带全队待办，替代原「协作任务派发」",
+  "version": "4.1.0",
+  "notice": "提取自己的抖音作品时，本机已登录抖音官方 CLI 就免费拿到文字稿和赞评藏转，别人的作品自动改走付费接口。",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

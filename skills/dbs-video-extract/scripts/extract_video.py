@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""一次执行 TikHub 数据查询和轻抖短视频文稿提取。"""
+"""一次执行短视频数据查询和文稿提取。
+
+本机已登录抖音官方 CLI 时，先免费试一次（只对登录账号自己的抖音作品有效）；
+试不通再走 TikHub 数据查询和轻抖文稿提取。
+"""
 
 from __future__ import annotations
 
@@ -10,6 +14,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+import douyin_cli
 import extract_video_transcript as transcript
 import tikhub_api as tikhub
 
@@ -89,6 +94,12 @@ def parse_args() -> argparse.Namespace:
         choices=("auto", "app", "web"),
         default="auto",
         help="TikHub 抖音作品数据源；小红书与视频号忽略此参数",
+    )
+    parser.add_argument(
+        "--douyin-cli",
+        choices=("auto", "off"),
+        default="auto",
+        help="auto：本机已登录抖音官方 CLI 时先免费试一次；off：直接走 TikHub 与轻抖",
     )
     parser.add_argument("--raw-data", action="store_true", help="保留 TikHub 完整响应")
     parser.add_argument(
@@ -264,6 +275,68 @@ def run_transcript(
         return {"ok": False, "error": str(error)}
 
 
+def attempt_douyin_cli(user_input: str, args: argparse.Namespace) -> dict[str, Any]:
+    """本机已登录抖音 CLI 时先试一次；失败只返回原因，由调用方改走付费接口。"""
+    try:
+        share_url = tikhub.extract_share_url(user_input)
+    except tikhub.TikHubError as error:
+        return {"ok": False, "fallback": True, "reason": str(error)}
+    if tikhub.detect_platform(share_url) != "douyin":
+        return {"ok": False, "fallback": True, "reason": "不是抖音链接"}
+    try:
+        resolved = tikhub.resolve_douyin_url(share_url, args.data_timeout)
+        link_type, _ = tikhub.classify_douyin_url(resolved)
+    except tikhub.TikHubError as error:
+        return {"ok": False, "fallback": True, "reason": str(error)}
+    if link_type != "video":
+        return {"ok": False, "fallback": True, "reason": "链接指向用户主页，不是单条作品"}
+    return douyin_cli.extract(
+        resolved,
+        share_url,
+        need_text=args.mode in ("both", "transcript"),
+        need_data=args.mode in ("both", "data"),
+    )
+
+
+def cli_result_parts(
+    cli_result: dict[str, Any],
+    args: argparse.Namespace,
+    credentials: dict[str, Any],
+) -> dict[str, Any]:
+    result: dict[str, Any] = {"route": "douyin_cli"}
+    if args.mode in ("both", "data"):
+        stats = cli_result.get("stats")
+        if stats:
+            result["data"] = {
+                "ok": True,
+                "provider": "抖音官方 CLI",
+                "link_type": "video",
+                "charged": False,
+                "response": stats,
+                "note": "抖音官方 CLI 不提供播放量。",
+            }
+        elif credentials["tikhub_configured"]:
+            result["data"] = run_data(cli_result["share_url"], args)
+        else:
+            result["data"] = {
+                "ok": False,
+                "error": "当前登录账号的作品列表里没有找到这条作品的数据。",
+            }
+    if args.mode in ("both", "transcript"):
+        item = transcript.save_item(
+            douyin_cli.transcript_item(cli_result), args.output_dir, args.overwrite
+        )
+        result["transcript"] = {
+            "ok": bool(item.get("ok")),
+            "provider": "抖音官方 CLI",
+            "charged": False,
+            "success_count": 1 if item.get("ok") else 0,
+            "failure_count": 0 if item.get("ok") else 1,
+            "items": [item],
+        }
+    return result
+
+
 def overall_status(parts: list[dict[str, Any]]) -> tuple[bool, bool]:
     attempted = [part for part in parts if not part.get("skipped")]
     successes = [part for part in attempted if part.get("ok") is True]
@@ -274,8 +347,17 @@ def overall_status(parts: list[dict[str, Any]]) -> tuple[bool, bool]:
 def main() -> int:
     args = parse_args()
     credentials = credential_summary()
+    cli_state = (
+        douyin_cli.status()
+        if args.douyin_cli == "auto"
+        else {"installed": False, "has_login": False, "disabled": True}
+    )
     if args.check_keys:
-        print(json.dumps(credentials, ensure_ascii=False, indent=2))
+        print(
+            json.dumps(
+                {**credentials, "douyin_cli": cli_state}, ensure_ascii=False, indent=2
+            )
+        )
         return 0 if credentials["credential_state"] != "unavailable" else 2
 
     needs_data = args.mode in ("both", "data")
@@ -284,6 +366,24 @@ def main() -> int:
         (needs_data and credentials["tikhub_configured"])
         or (needs_transcript and credentials["qingdou_configured"])
     )
+    cli_attempt: dict[str, Any] | None = None
+    if cli_state.get("has_login"):
+        try:
+            user_input = collect_input(args)
+        except CombinedError as error:
+            print(json.dumps({"ok": False, "error": str(error)}, ensure_ascii=False))
+            return 2
+        cli_attempt = attempt_douyin_cli(user_input, args)
+        if cli_attempt.get("ok"):
+            result = {"mode": args.mode, **credentials, "douyin_cli": cli_state}
+            result.update(cli_result_parts(cli_attempt, args, credentials))
+            parts = [result[key] for key in ("data", "transcript") if key in result]
+            ok, partial_success = overall_status(parts)
+            result["ok"] = ok
+            result["partial_success"] = partial_success
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0 if ok else 1
+
     if not has_required_key:
         print(
             json.dumps(
@@ -291,6 +391,8 @@ def main() -> int:
                     "ok": False,
                     "mode": args.mode,
                     **credentials,
+                    "douyin_cli": cli_state,
+                    "douyin_cli_attempt": cli_attempt,
                     "next_step": (
                         "先按需要的结果选择服务并完成充值。充值后不要发送凭证，"
                         "只需回复已充值，再按 setup_commands 在本地安全保存并复查状态。"
@@ -302,13 +404,21 @@ def main() -> int:
         )
         return 2
 
-    try:
-        user_input = collect_input(args)
-    except CombinedError as error:
-        print(json.dumps({"ok": False, "error": str(error)}, ensure_ascii=False))
-        return 2
+    if cli_attempt is None:
+        try:
+            user_input = collect_input(args)
+        except CombinedError as error:
+            print(json.dumps({"ok": False, "error": str(error)}, ensure_ascii=False))
+            return 2
 
-    result: dict[str, Any] = {"mode": args.mode, **credentials}
+    result: dict[str, Any] = {
+        "mode": args.mode,
+        **credentials,
+        "route": "paid_api",
+        "douyin_cli": cli_state,
+    }
+    if cli_attempt is not None:
+        result["douyin_cli_attempt"] = cli_attempt
     parts: list[dict[str, Any]] = []
     data_result: dict[str, Any] | None = None
     if args.mode in ("both", "data"):

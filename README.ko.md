@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.0.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.1.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | 명령 | 용도 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 플랫폼 링크로 작품 데이터와 음성 원고를 가져옵니다. 외부 서비스 자격 증명이 필요합니다 |
+| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 플랫폼 링크로 작품 데이터와 음성 원고를 가져옵니다. 본인 Douyin 작품은 공식 Douyin CLI로 무료 추출할 수 있고, 그 외에는 외부 서비스 자격 증명이 필요합니다 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 로컬 영상을 장으로 나누고, 편집 소프트웨어에 가져올 수 있는 내비게이션 바를 만듭니다 |
 
 ### 실행, 학습, 의사결정
