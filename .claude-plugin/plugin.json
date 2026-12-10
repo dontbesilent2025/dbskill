@@ -16,6 +16,7 @@
     "./skills/dbs-content-system",
     "./skills/dbs-video-extract",
     "./skills/dbs-video-navigation",
+    "./skills/dbs-video-info-overlay",
     "./skills/dbs-knowledge",
     "./skills/dbs-title-cover-intro",
     "./skills/dbs-deconstruct",
