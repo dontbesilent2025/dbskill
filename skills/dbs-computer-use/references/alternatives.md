@@ -1,6 +1,6 @@
 # 其他 computer use 方案
 
-ego-browser、Cua Driver、agent-desktop 和 Agent 自带的 computer use 都不适合当前情况时读取本文件。下列方案没有放进默认流程，各自写明原因和适用情况。推荐其中任何一个，同样按 SKILL.md 第 2 步先说明、经用户同意再装。
+Cua Driver、agent-desktop 和 Agent 自带的 computer use 都不适合当前情况时读取本文件。下列方案没有放进默认流程，各自写明原因和适用情况。推荐其中任何一个，同样按 SKILL.md 第 2 步先说明、经用户同意再装。
 
 | 方案 | 系统 | 为什么不默认用 | 什么情况可以考虑 |
 | --- | --- | --- | --- |

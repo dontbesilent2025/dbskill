@@ -1,6 +1,6 @@
 # 安装与授权
 
-SKILL.md 第 2 步需要推荐安装、或第 3 步需要给授权步骤时读取本文件。所有安装命令都会从官方地址下载并运行脚本（ego lite 是下载官方安装包，不运行脚本）：先把命令和它会做什么告诉用户，用户同意后再执行。系统授权弹窗由用户自己点。命令以各工具官方文档为准，执行前发现与官方文档不一致时，按官方文档并告诉用户。
+SKILL.md 第 2 步需要推荐安装、或第 3 步需要给授权步骤时读取本文件。所有安装命令都会从官方地址下载并运行脚本：先把命令和它会做什么告诉用户，用户同意后再执行。系统授权弹窗由用户自己点。命令以各工具官方文档为准，执行前发现与官方文档不一致时，按官方文档并告诉用户。
 
 ## 推荐哪一个
 
@@ -9,8 +9,7 @@ SKILL.md 第 2 步需要推荐安装、或第 3 步需要给授权步骤时读�
 | 什么都没装 | Cua Driver | 据其他团队测试完成率更高；macOS、Windows、Linux 都能后台操作；一条命令能注册到这台电脑上的多个 Agent |
 | 用户不想运行安装脚本，或只想先试试 | agent-desktop | 只需要 npm；任何能运行 shell 的 Agent 都能用 |
 | 当前 Agent 不能接 MCP，但能运行 shell | agent-desktop | Cua 的完整能力需要 MCP；agent-desktop 是命令行，直接可用 |
-| 网页任务需要用户已登录的网站（macOS、Windows） | ego lite（ego-browser） | 导入用户浏览器（Chrome、Arc、Dia、Safari 等）的登录状态，在独立空间里后台操作，不碰用户的标签页 |
-| 网页任务需要用户已登录的浏览器，Cua 接管不了，且装不了 ego lite（例如 Linux） | OpenCode Browse | 通过浏览器扩展使用用户自己的浏览器和登录状态，在后台标签页里操作 |
+| 网页任务需要用户已登录的浏览器，Cua 接管不了 | OpenCode Browse | 通过浏览器扩展使用用户自己的浏览器和登录状态，在后台标签页里操作 |
 
 ## Cua Driver
 
@@ -37,22 +36,6 @@ SKILL.md 第 2 步需要推荐安装、或第 3 步需要给授权步骤时读�
 | Linux（Ubuntu 24.04 及以上） | `npm install -g agent-desktop` | 需要图形会话和 AT-SPI 总线 | `agent-desktop status` |
 
 装好后不需要注册，Agent 直接通过 shell 调用；第一次使用前读 [agent-desktop.md](agent-desktop.md)。
-
-## ego lite（网页登录场景）
-
-| 系统 | 安装 |
-| --- | --- |
-| macOS | 从官方仓库 README（github.com/citrolabs/ego-lite）里的下载链接下载 dmg（分 Apple Silicon 和 Intel），拖进「应用程序」 |
-| Windows | 从同一 README 下载 exe 安装包运行 |
-| 只装 Skill | `npx skills add citrolabs/ego-lite`；第一次用时仍需装上面的 App，只装 Skill 用不了 |
-
-然后：
-
-1. 用户打开 ego lite 走完首次启动引导。导入页可以选从哪个浏览器导入登录状态、书签等数据；导入后 Agent 能以用户身份访问这些网站，由用户自己决定导不导、导哪个。
-2. 引导结束后 App 会注册 `ego-browser` 命令，并把 ego-browser Skill 装进各 Agent 的 Skill 目录。
-3. 运行 `ego-browser --version` 和 `ego-browser skill` 确认可用。
-
-macOS 上可用 `codesign -dv` 和 `spctl -a -vv` 检查安装包：开发者应为 CITRO LABS PTE. LIMITED，并通过苹果公证。
 
 ## OpenCode Browse（可选，网页登录场景）
 

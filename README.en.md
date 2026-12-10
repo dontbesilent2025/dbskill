@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.4.1-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** New `/dbs-video-info-overlay` (talking-head info overlay): it finds information your video doesn't say but viewers need, animates it at the top of the frame after you confirm (11 styles), and exports a transparent video the same length as the original to drop onto the top track in Jianying. macOS only.
+**This update:** `/dbs-computer-use` no longer switches to the ego browser on its own. When you name Dia, Arc, or another browser, the Agent works directly in that browser and keeps your existing logins; if a formatted paste is needed, it asks you once before bringing the window to the front.
 
 ## What dbskill is
 

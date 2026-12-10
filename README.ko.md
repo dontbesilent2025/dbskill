@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.4.1-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-video-info-overlay`(토크 영상 정보 애니메이션)를 추가했습니다. 영상에서 말하지 않았지만 시청자에게 필요한 정보를 찾아, 확인 후 화면 상단 정보 애니메이션(11가지 스타일)으로 만들고 원본과 같은 길이의 투명 영상으로 내보냅니다. 剪映 맨 위 트랙에 올리면 됩니다. macOS 전용.
+**이번 업데이트:** `/dbs-computer-use`가 더 이상 ego 브라우저로 자동 전환하지 않습니다. Dia, Arc 등 브라우저를 지정하면 Agent가 그 브라우저에서 직접 작업하고 기존 로그인 상태를 그대로 사용합니다. 서식 있는 붙여넣기가 필요하면 창을 앞으로 가져와도 되는지 한 번 묻습니다.
 
 ## dbskill 이란
 

@@ -2,11 +2,11 @@
 
 简体中文 | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.4.1-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.5.0-2563EB.svg?style=flat-square)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE)
 
-**本次更新：** 新增「口播信息增量动画」`/dbs-video-info-overlay`：找出口播没说、观众又需要的信息，确认后在画面顶部做成信息动画（11 种风格可选），导出与原片等长的透明视频，放到剪映最上层轨道即可。仅支持 macOS。
+**本次更新：** `/dbs-computer-use` 不再自动改用 ego 浏览器：你指定 Dia、Arc 等浏览器时，Agent 直接在这个浏览器里操作，保留你原来的登录状态；需要带格式粘贴时，会先问你一次能否切到前台
 
 ## dbskill 是什么
 

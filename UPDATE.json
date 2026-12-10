@@ -1,5 +1,5 @@
 {
-  "version": "4.4.1",
-  "notice": "完整安装 dbskill 时也会装上口播信息增量动画，不用再单独安装",
+  "version": "4.5.0",
+  "notice": "电脑操作不再自动改用 ego 浏览器，直接在你指定的 Dia 等浏览器里操作，保留原来的登录状态",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
