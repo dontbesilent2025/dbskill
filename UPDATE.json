@@ -1,5 +1,5 @@
 {
-  "version": "4.1.1",
-  "notice": "研究类 Skill 的联网条件写清楚：看结论是否依赖某个事实，靠史实的问题更稳定地先核实再下结论",
+  "version": "4.2.0",
+  "notice": "标准答案的资料来源逐条标明已读原文还是只看了搜索摘要，结论依赖的事实要读过原文才算核实",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
