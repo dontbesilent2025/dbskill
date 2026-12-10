@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbs-video-info-overlay（口播信息增量动画）"
+  short_description: "找出口播之外的信息增量，在画面顶部做信息动画（11 种风格可选），导出和原片等长的透明叠加视频"
+  default_prompt: "使用 $dbs-video-info-overlay 读取我的视频和字幕，先列出值得补充的信息增量给我确认，再做顶部卡片动画并导出整条透明叠加视频。"

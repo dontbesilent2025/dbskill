@@ -2,15 +2,15 @@
 
 简体中文 | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.3.0-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.4.0-2563EB.svg?style=flat-square)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE)
 
-**本次更新：** 新增「团队共享盘」`/dbs-team-drive`：分轮问清团队成员和信息来源，过滤出工作内容汇进一个共享文件夹，只用飞书的同事由常开的电脑定时拉取，并带一份全队共用的待办。原「协作任务派发」`/dbs-human-dispatch` 已下线，更新时会清理旧入口。
+**本次更新：** 新增「口播信息增量动画」`/dbs-video-info-overlay`：找出口播没说、观众又需要的信息，确认后在画面顶部做成信息动画（11 种风格可选），导出与原片等长的透明视频，放到剪映最上层轨道即可。仅支持 macOS。
 
 ## dbskill 是什么
 
-dbskill 是 dontbesilent 制作的中文 AI Skills 工具箱，共 38 个 Skill。安装到豆包、WorkBuddy、Claude Code、Codex 等支持 Skills 的 Agent 后，可以在对话里直接使用
+dbskill 是 dontbesilent 制作的中文 AI Skills 工具箱，共 39 个 Skill。安装到豆包、WorkBuddy、Claude Code、Codex 等支持 Skills 的 Agent 后，可以在对话里直接使用
 
 Skill 是一套写给 Agent 的做事方法。装好 dbskill 后，你可以让 Agent：
 
@@ -149,6 +149,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | --- | --- |
 | [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 根据平台链接取得作品数据和语音文字稿；自己的抖音作品可用抖音官方 CLI 免费提取，其余需要外部服务凭证 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 为本地视频划分章节，生成可导入剪辑软件的导航条 |
+| [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 为口播视频找出口播之外的信息，在画面顶部做信息动画，导出可叠加进剪映的透明视频（仅 macOS） |
 
 ### 行动、学习与决策
 

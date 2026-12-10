@@ -10,6 +10,7 @@ dbs-content-risk-check
 dbs-content-system
 dbs-video-extract
 dbs-video-navigation
+dbs-video-info-overlay
 dbs-knowledge
 dbs-title-cover-intro
 dbs-deconstruct

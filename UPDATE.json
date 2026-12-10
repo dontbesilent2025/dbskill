@@ -1,5 +1,5 @@
 {
-  "version": "4.3.0",
-  "notice": "说人话和平铺直叙写作会把「长出」「引出」这类笼统动词、自造说法改成实际发生的事",
+  "version": "4.4.0",
+  "notice": "新增口播信息增量动画：找出口播没说的信息，在画面顶部做成动画，导出可直接叠进剪映的透明视频",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

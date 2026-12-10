@@ -23,7 +23,7 @@ group_for() {
       echo "必装入口" ;;
     dbs-diagnosis|dbs-standard-answer|dbs-theory-grounding|dbs-deconstruct|dbs-goal|dbs-goal-hold|dbs-good-question|dbs-jtbd|dbs-action)
       echo "看商业问题" ;;
-    dbs-content|dbs-content-value|dbs-video-navigation|dbs-content-risk-check|dbs-benchmark|dbs-title-cover-intro|dbs-ai-check|dbs-plain-writing|dbs-wechat-html|dbs-spread|dbs-resonate|dbs-script-flow|dbs-video-extract)
+    dbs-content|dbs-content-value|dbs-video-navigation|dbs-video-info-overlay|dbs-content-risk-check|dbs-benchmark|dbs-title-cover-intro|dbs-ai-check|dbs-plain-writing|dbs-wechat-html|dbs-spread|dbs-resonate|dbs-script-flow|dbs-video-extract)
       echo "做内容" ;;
     dbs-content-system)
       echo "进阶-内容工程" ;;
