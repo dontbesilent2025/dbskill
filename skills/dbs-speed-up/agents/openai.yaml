@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbs-speed-up（并行提速）"
+  short_description: "调用时先把剩余工作拆开并行，再持续输出进度条，多个子 Agent 分条显示加总进度，无进展也定时报"
+  default_prompt: "使用 $dbs-speed-up，把剩下的活能并行的拆开同时做，并每 3 分钟报一次进度条。"

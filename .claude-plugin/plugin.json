@@ -42,6 +42,7 @@
     "./skills/dbs-resonate",
     "./skills/dbs-script-flow",
     "./skills/dbs-sync-to-dondon",
-    "./skills/dbs-computer-use"
+    "./skills/dbs-computer-use",
+    "./skills/dbs-speed-up"
   ]
 }

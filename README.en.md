@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.6.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** `/dbs-computer-use` no longer switches to the ego browser on its own. When you name Dia, Arc, or another browser, the Agent works directly in that browser and keeps your existing logins; if a formatted paste is needed, it asks you once before bringing the window to the front.
+**This update:** New `/dbs-speed-up` (parallel speed-up): when a long task is slow, it splits the remaining work into independent pieces, runs them on several sub-agents at once, and keeps showing progress bars in the conversation, with a regular update even when nothing has changed. It still stops for your confirmation before sending, deleting, publishing, or paying.
 
 ## What dbskill is
 
-dbskill is a Chinese AI Skills toolkit made by dontbesilent, with 39 Skills. After you install it in Doubao, WorkBuddy, Claude Code, Codex, or another Agent that supports Skills, you can use it directly in the conversation.
+dbskill is a Chinese AI Skills toolkit made by dontbesilent, with 40 Skills. After you install it in Doubao, WorkBuddy, Claude Code, Codex, or another Agent that supports Skills, you can use it directly in the conversation.
 
 A Skill is a working method written for an Agent. With dbskill installed, you can ask your Agent to:
 
@@ -184,6 +184,7 @@ When a text sounds "too AI", first decide who will read it, then pick the Skill:
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | Makes a new Skill or improves an existing one |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Installs Skills into multiple Agents and cleans up duplicate entries |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Lets an Agent operate web pages and desktop apps on your computer, in the background where possible without taking over your mouse; explains and guides installation when a tool is missing, and stops for your confirmation before paying, deleting, or sending |
+| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | When a long task is slow, splits the remaining work across several sub-agents running at once and keeps showing progress bars, with a regular update even when nothing has changed |
 
 ## Installation details
 

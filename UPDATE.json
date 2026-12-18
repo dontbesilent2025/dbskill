@@ -1,5 +1,5 @@
 {
-  "version": "4.5.0",
-  "notice": "电脑操作不再自动改用 ego 浏览器，直接在你指定的 Dia 等浏览器里操作，保留原来的登录状态",
+  "version": "4.6.0",
+  "notice": "新增「并行提速」：长任务慢时把剩下的活拆给多个子 Agent 同时做，并持续显示进度条",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

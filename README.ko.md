@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.6.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-computer-use`가 더 이상 ego 브라우저로 자동 전환하지 않습니다. Dia, Arc 등 브라우저를 지정하면 Agent가 그 브라우저에서 직접 작업하고 기존 로그인 상태를 그대로 사용합니다. 서식 있는 붙여넣기가 필요하면 창을 앞으로 가져와도 되는지 한 번 묻습니다.
+**이번 업데이트:** `/dbs-speed-up`(병렬 가속)을 추가했습니다. 긴 작업이 느릴 때 남은 일을 서로 의존하지 않는 조각으로 나눠 여러 하위 Agent 가 동시에 처리하고, 대화 안에 진행률 막대를 계속 보여 줍니다. 진전이 없어도 정기적으로 알려 줍니다. 전송, 삭제, 게시, 결제 전에는 이전처럼 멈추고 확인을 받습니다.
 
 ## dbskill 이란
 
-dbskill 은 dontbesilent 가 만든 중국어 AI Skills 도구 상자이며, Skill 39 개로 구성됩니다. 豆包, WorkBuddy, Claude Code, Codex 등 Skills 를 지원하는 Agent 에 설치하면 대화에서 바로 사용할 수 있습니다.
+dbskill 은 dontbesilent 가 만든 중국어 AI Skills 도구 상자이며, Skill 40 개로 구성됩니다. 豆包, WorkBuddy, Claude Code, Codex 등 Skills 를 지원하는 Agent 에 설치하면 대화에서 바로 사용할 수 있습니다.
 
 Skill 은 Agent 에게 주는 작업 방법입니다. dbskill 을 설치하면 Agent 에게 다음을 맡길 수 있습니다.
 
@@ -184,6 +184,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 새 Skill 을 만들거나 기존 Skill 을 개선합니다 |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Skill 을 여러 Agent 에 설치하고 중복된 진입점을 정리합니다 |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Agent 가 컴퓨터에서 웹페이지와 데스크톱 앱을 조작하게 합니다. 가능하면 백그라운드에서 진행해 마우스를 빼앗지 않고, 도구가 없으면 먼저 설명한 뒤 설치를 안내하며, 결제, 삭제, 전송 전에는 멈추고 확인을 받습니다 |
+| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | 긴 작업이 느릴 때 남은 일을 여러 하위 Agent 에 나눠 동시에 진행하고, 진행률 막대를 계속 보여 줍니다. 진전이 없어도 정기적으로 알려 줍니다 |
 
 ## 설치 세부 정보
 
