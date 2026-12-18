@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.6.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.7.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-speed-up`(병렬 가속)을 추가했습니다. 긴 작업이 느릴 때 남은 일을 서로 의존하지 않는 조각으로 나눠 여러 하위 Agent 가 동시에 처리하고, 대화 안에 진행률 막대를 계속 보여 줍니다. 진전이 없어도 정기적으로 알려 줍니다. 전송, 삭제, 게시, 결제 전에는 이전처럼 멈추고 확인을 받습니다.
+**이번 업데이트:** `/dbs-speed-up`(병렬 가속)의 진행 표시가 더 잘 보입니다. 대화 안의 코드 블록 진행률 막대는 그대로 표시하고, Claude 데스크톱 앱에서는 메시지 아래 작업 목록에 각 하위 작업의 진행률을 함께 보여 줍니다. Claude Code CLI 에서는 동의하면 입력창 아래에 상시 진행 상태 줄을 추가할 수 있으며 5초마다 자동으로 새로 고칩니다.
 
 ## dbskill 이란
 

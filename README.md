@@ -2,11 +2,11 @@
 
 简体中文 | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.6.0-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.7.0-2563EB.svg?style=flat-square)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE)
 
-**本次更新：** 新增「并行提速」`/dbs-speed-up`：长任务做得慢时，把剩下的活拆成互不依赖的几份，同时交给多个子 Agent 做，并在对话里持续显示进度条，没有进展也定时报一次；发送、删除、发布、付费前照样停下等你确认。
+**本次更新：** 「并行提速」`/dbs-speed-up` 的进度条更显眼：对话里照常显示代码块进度条；在 Claude 桌面版，消息下方的任务清单同步显示每个子任务的百分比；在 Claude Code 命令行，经你同意后可以在输入框下方加一条常驻的进度状态栏，每 5 秒自动刷新。
 
 ## dbskill 是什么
 

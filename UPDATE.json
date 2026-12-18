@@ -1,5 +1,5 @@
 {
-  "version": "4.6.0",
-  "notice": "新增「并行提速」：长任务慢时把剩下的活拆给多个子 Agent 同时做，并持续显示进度条",
+  "version": "4.7.0",
+  "notice": "并行提速的进度条更显眼：桌面版同步到任务清单，命令行可加常驻底部状态栏",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
