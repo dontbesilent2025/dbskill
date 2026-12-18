@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | 繁體中文
 
-[![Version](https://img.shields.io/badge/version-4.7.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.8.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**本次更新：** 「並行提速」`/dbs-speed-up` 的進度條更顯眼：對話裡照常顯示程式碼區塊進度條；在 Claude 桌面版，訊息下方的任務清單同步顯示每個子任務的百分比；在 Claude Code 命令列，經你同意後可以在輸入框下方加一條常駐的進度狀態列，每 5 秒自動更新。
+**本次更新：** 「並行提速」`/dbs-speed-up` 在 Codex 裡也會派子代理同時做，不再只並行跑命令；Codex 等子代理時不能定時回報進度，改為派出時、每完成一步和全部完成時顯示進度條。
 
 ## dbskill 是什麼
 

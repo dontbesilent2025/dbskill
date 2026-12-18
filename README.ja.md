@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.7.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.8.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** `/dbs-speed-up`（並行で高速化）の進捗表示が見やすくなりました。会話内のコードブロック進捗バーはこれまでどおり表示し、Claude デスクトップ版ではメッセージ下のタスクリストに各サブタスクの割合を同期します。Claude Code CLI では、同意があれば入力欄の下に常駐する進捗ステータスラインを追加でき、5 秒ごとに自動更新されます。
+**今回の更新：** `/dbs-speed-up`（並行で高速化）は Codex でもサブエージェントを起動して同時に進めるようになり、コマンドの並行実行だけではなくなりました。Codex はサブエージェントを待つ間は定期報告できないため、進捗バーは開始時、各ステップ完了時、全体完了時に表示します。
 
 ## dbskill とは
 

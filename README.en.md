@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.7.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.8.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** `/dbs-speed-up` (parallel speed-up) shows progress more clearly: code-block progress bars still appear in the conversation; in the Claude desktop app, the task list under the message mirrors each sub-task's percentage; in the Claude Code CLI, with your consent, a persistent progress status line can sit below the input box and refresh every 5 seconds.
+**This update:** `/dbs-speed-up` (parallel speed-up) now spawns sub-agents in Codex too, instead of only running commands in parallel. Codex can't post timed progress while it waits for sub-agents, so the progress bar appears when work is dispatched, after each completed step, and at the end.
 
 ## What dbskill is
 

@@ -1,5 +1,5 @@
 {
-  "version": "4.7.0",
-  "notice": "并行提速的进度条更显眼：桌面版同步到任务清单，命令行可加常驻底部状态栏",
+  "version": "4.8.0",
+  "notice": "并行提速在 Codex 里也会派子代理同时做，不再只并行跑命令",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
