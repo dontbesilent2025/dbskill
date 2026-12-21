@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.8.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-speed-up`(병렬 가속)이 이제 Codex 에서도 하위 에이전트를 띄워 동시에 진행하며, 명령만 병렬로 실행하지 않습니다. Codex 는 하위 에이전트를 기다리는 동안 정기 보고를 할 수 없어, 진행률 막대는 작업을 나눌 때, 각 단계를 마칠 때, 전체가 끝날 때 표시합니다.
+**이번 업데이트:** [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) 짧은 숨 고르기는 유지하고 긴 공백은 영상과 음성에서 함께 잘라냅니다 · [MIT](skills/dbs-video-pause/LICENSE)
 
 ## dbskill 이란
 
-dbskill 은 dontbesilent 가 만든 중국어 AI Skills 도구 상자이며, Skill 40 개로 구성됩니다. 豆包, WorkBuddy, Claude Code, Codex 등 Skills 를 지원하는 Agent 에 설치하면 대화에서 바로 사용할 수 있습니다.
+dbskill 은 dontbesilent 가 만든 중국어 AI Skills 도구 상자이며, Skill 41 개로 구성됩니다. 豆包, WorkBuddy, Claude Code, Codex 등 Skills 를 지원하는 Agent 에 설치하면 대화에서 바로 사용할 수 있습니다.
 
 Skill 은 Agent 에게 주는 작업 방법입니다. dbskill 을 설치하면 Agent 에게 다음을 맡길 수 있습니다.
 
@@ -148,6 +148,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | 명령 | 용도 |
 | --- | --- |
 | [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 플랫폼 링크로 작품 데이터와 음성 원고를 가져옵니다. 본인 Douyin 작품은 공식 Douyin CLI로 무료 추출할 수 있고, 그 외에는 외부 서비스 자격 증명이 필요합니다 |
+| [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 짧은 숨 고르기는 유지하고 긴 공백은 영상과 음성에서 함께 잘라냅니다 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 로컬 영상을 장으로 나누고, 편집 소프트웨어에 가져올 수 있는 내비게이션 바를 만듭니다 |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 토크 영상에서 말하지 않은 정보를 찾아 화면 상단 정보 애니메이션으로 만들고, 편집 소프트웨어에 겹칠 수 있는 투명 영상으로 내보냅니다 (macOS 전용) |
 

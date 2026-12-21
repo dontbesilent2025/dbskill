@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbs-video-pause（处理气口）"
+  short_description: "把口播视频里的长停顿剪短，保留自然短换气，另存音画同步的紧凑版视频"
+  default_prompt: "使用 $dbs-video-pause 剪掉这段口播里拖沓的气口，保留短换气，复核音画同步并另存视频。"

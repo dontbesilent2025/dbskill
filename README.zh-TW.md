@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | 繁體中文
 
-[![Version](https://img.shields.io/badge/version-4.8.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**本次更新：** 「並行提速」`/dbs-speed-up` 在 Codex 裡也會派子代理同時做，不再只並行跑命令；Codex 等子代理時不能定時回報進度，改為派出時、每完成一步和全部完成時顯示進度條。
+**本次更新：** [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) 剪短口播中的長停頓，保留短換氣並同步剪輯影音 · [MIT](skills/dbs-video-pause/LICENSE)
 
 ## dbskill 是什麼
 
-dbskill 是 dontbesilent 製作的中文 AI Skills 工具箱，共 40 個 Skill。安裝到豆包、WorkBuddy、Claude Code、Codex 等支援 Skills 的 Agent 後，可以在對話中直接使用。
+dbskill 是 dontbesilent 製作的中文 AI Skills 工具箱，共 41 個 Skill。安裝到豆包、WorkBuddy、Claude Code、Codex 等支援 Skills 的 Agent 後，可以在對話中直接使用。
 
 Skill 是一套寫給 Agent 的做事方法。裝好 dbskill 後，你可以讓 Agent：
 
@@ -148,6 +148,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | 命令 | 用途 |
 | --- | --- |
 | [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 根據平台連結取得作品資料和語音文字稿；自己的抖音作品可用抖音官方 CLI 免費提取，其餘需要外部服務憑證 |
+| [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 剪短口播中的長停頓，保留短換氣並同步剪輯影音 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 為本機影片劃分章節，產生可匯入剪輯軟體的導航條 |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 為口播影片找出口播之外的資訊，在畫面頂部做資訊動畫，匯出可疊加進剪映的透明影片（僅 macOS） |
 

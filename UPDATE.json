@@ -1,5 +1,5 @@
 {
-  "version": "4.8.0",
-  "notice": "并行提速在 Codex 里也会派子代理同时做，不再只并行跑命令",
+  "version": "4.9.0",
+  "notice": "新增处理气口，自动剪短口播视频里的长停顿，保留短换气并同步裁剪画面和声音",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

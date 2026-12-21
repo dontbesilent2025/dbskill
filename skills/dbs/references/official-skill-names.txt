@@ -9,6 +9,7 @@ dbs-content-value
 dbs-content-risk-check
 dbs-content-system
 dbs-video-extract
+dbs-video-pause
 dbs-video-navigation
 dbs-video-info-overlay
 dbs-knowledge
