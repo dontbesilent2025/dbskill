@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ When a text sounds "too AI", first decide who will read it, then pick the Skill:
 
 | Command | Use |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | Gets post data and speech transcripts from platform links; your own Douyin posts can be extracted free with the official Douyin CLI; others require external service credentials |
+| [`/dbs-social-data`](skills/dbs-social-data/SKILL.md) | Mainly for Douyin: finds top posts on a topic, an account's most-liked posts, recurring questions in comments, and trending posts from small accounts; compares a post with the account's median, checks creator rates, and extracts video transcripts from links. Requires external service credentials; transcripts of your own Douyin posts are free with the official Douyin CLI |
 | [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | Shortens pauses in talking-head videos while keeping brief breaths and synchronized audio |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | Splits a local video into chapters and creates a navigation bar you can import into a video editor |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | Finds information a talking-head video doesn't say, animates it at the top of the frame, and exports a transparent overlay for your video editor (macOS only) |

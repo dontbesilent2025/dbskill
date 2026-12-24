@@ -109,7 +109,7 @@ def find_api_key() -> str:
                     return key_line.group(1)
     if (
         sys.platform == "darwin"
-        and os.environ.get("DBS_VIDEO_EXTRACT_DISABLE_KEYCHAIN") != "1"
+        and "1" not in (os.environ.get("DBS_SOCIAL_DATA_DISABLE_KEYCHAIN"), os.environ.get("DBS_VIDEO_EXTRACT_DISABLE_KEYCHAIN"))
     ):
         try:
             result = subprocess.run(
@@ -150,7 +150,7 @@ def request_json(
         headers={
             "Accept": "application/json",
             "Content-Type": "application/json;charset=UTF-8",
-            "User-Agent": "dbs-video-extract/1.0",
+            "User-Agent": "dbs-social-data/1.0",
             "x-api-key": api_key,
         },
     )

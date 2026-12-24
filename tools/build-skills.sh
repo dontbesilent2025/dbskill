@@ -23,7 +23,7 @@ group_for() {
       echo "必装入口" ;;
     dbs-diagnosis|dbs-standard-answer|dbs-theory-grounding|dbs-deconstruct|dbs-goal|dbs-goal-hold|dbs-good-question|dbs-jtbd|dbs-action)
       echo "看商业问题" ;;
-    dbs-content|dbs-content-value|dbs-video-navigation|dbs-video-info-overlay|dbs-content-risk-check|dbs-benchmark|dbs-title-cover-intro|dbs-ai-check|dbs-plain-writing|dbs-wechat-html|dbs-spread|dbs-resonate|dbs-script-flow|dbs-video-extract)
+    dbs-content|dbs-content-value|dbs-video-navigation|dbs-video-info-overlay|dbs-content-risk-check|dbs-benchmark|dbs-title-cover-intro|dbs-ai-check|dbs-plain-writing|dbs-wechat-html|dbs-spread|dbs-resonate|dbs-script-flow|dbs-social-data)
       echo "做内容" ;;
     dbs-content-system)
       echo "进阶-内容工程" ;;
@@ -187,7 +187,7 @@ Trae Solo 一个 zip 装一个 skill。本压缩包按使用场景分了几个�
 - **dbs-wechat-html** — 微信公众号 HTML 生成（15 种经典风格，支持预览和全量生成）
 - **dbs-spread** — 传播心理解码
 - **dbs-resonate** — 文稿共鸣诊断
-- **dbs-video-extract** — 短视频信息提取（查询作品／账号数据并生成语音文字稿）
+- **dbs-social-data** — 社媒数据查询（找爆款、拆账号、读评论、看榜单，并提取视频文字稿）
 
 ## 进阶-内容工程
 

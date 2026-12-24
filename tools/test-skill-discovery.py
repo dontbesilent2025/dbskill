@@ -19,10 +19,10 @@ class Discovery(unittest.TestCase):
 
     def test_navigation_and_neighbors_are_distinct(self):
         descriptions = {x['name']: x['description'] for x in m.load_catalog(ROOT / 'skills/dbs', ROOT)}
-        for name in ('dbs-video-navigation', 'dbs-video-extract', 'dbs-title-cover-intro', 'dbs-content-risk-check'):
+        for name in ('dbs-video-navigation', 'dbs-social-data', 'dbs-title-cover-intro', 'dbs-content-risk-check'):
             actual = m.read_frontmatter_description(ROOT / 'skills' / name / 'SKILL.md')
             self.assertEqual(actual, descriptions[name])
-        self.assertEqual(len({descriptions[n] for n in ('dbs-video-navigation', 'dbs-video-extract', 'dbs-title-cover-intro')}), 3)
+        self.assertEqual(len({descriptions[n] for n in ('dbs-video-navigation', 'dbs-social-data', 'dbs-title-cover-intro')}), 3)
 
     def test_missing_broken_and_conflicting_installations(self):
         with tempfile.TemporaryDirectory() as d:

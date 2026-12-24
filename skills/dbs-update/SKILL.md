@@ -31,7 +31,7 @@ description: 更新官方 dbskill，并保留其他 Skill 与用户存档。用�
    claude plugin update dbs@dontbesilent-skills
    ```
 
-   用户单独安装过其他插件（例如 `dbs-diagnosis@dontbesilent-skills`）时，对每个插件分别执行 `claude plugin update`。不要为插件用户再执行 Skills CLI 安装，否则会多出一套副本。
+   用户单独安装过其他插件（例如 `dbs-diagnosis@dontbesilent-skills`）时，对每个插件分别执行 `claude plugin update`；名称在第 4 步名单里的插件跳过更新，留到第 4 步处理。不要为插件用户再执行 Skills CLI 安装，否则会多出一套副本。
 
 3. 更新 Skills CLI 渠道：
 
@@ -43,7 +43,7 @@ description: 更新官方 dbskill，并保留其他 Skill 与用户存档。用�
 
 4. 清理已下线的官方旧入口。名单与官方历史版本指纹在本 Skill 的 [references/retired-skills.json](references/retired-skills.json)：
 
-   - **Claude Code 插件渠道**：`claude plugin list` 中以 `@dontbesilent-skills` 结尾、且名称在名单里的插件，逐个执行 `claude plugin uninstall <名称>@dontbesilent-skills`。
+   - **Claude Code 插件渠道**：`claude plugin list` 中以 `@dontbesilent-skills` 结尾、且名称在名单里的插件，逐个执行 `claude plugin uninstall <名称>@dontbesilent-skills`。名单里带 `renamed_to` 的是改名：用户没有安装 `dbs@dontbesilent-skills` 总入口时，先执行 `claude plugin install <新名称>@dontbesilent-skills`，成功后再卸载旧的；安装失败就保留旧插件并说明。
    - **本地 Skill 目录**：解析本 Skill 所在目录的绝对路径，运行其中的 `scripts/cleanup_retired_skills.py`（macOS 与 Linux 用 `python3`，Windows 用 `python` 或 `py`）。脚本只移除失效链接和指向官方旧版本的链接；与官方旧版本完全一致的目录移到 `~/.dbs/retired-skills/<时间>/` 备份；其余同名项保留并说明原因。
    - 当前环境没有 Python 时跳过脚本，在回复中列出名单里的名称，请用户自行检查各 Agent 的 Skill 目录。
 
@@ -66,6 +66,8 @@ description: 更新官方 dbskill，并保留其他 Skill 与用户存档。用�
 清理了旧入口时追加一句：
 
 > 已清理下线的旧入口：{名称与位置}。{有备份时：原文件备份在 `{备份目录}`。}{有保留项时：`{路径}` 与官方版本不一致，已保留。}
+
+名单里带 `renamed_to` 的，告诉用户新名称：「`/{旧名称}` 已改名为 `/{新名称}`，原有功能继续可用。」
 
 没有残留时不提清理。
 

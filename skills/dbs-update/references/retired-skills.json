@@ -48,6 +48,20 @@
         "55ee3012c36933c51e1a3c95531be5f8a334c423651b341c821d7d42b0b7c2a3",
         "5d992146b5e5376d6de2c5c0ca3341df684954c36dbd2faad94f19da7dd5a358"
       ]
+    },
+    {
+      "name": "dbs-video-extract",
+      "renamed_to": "dbs-social-data",
+      "note": "改名，不是下线。插件用户先安装新插件 dbs-social-data@dontbesilent-skills，成功后再卸载旧插件。",
+      "sha256": [
+        "00cf87d76b6e142dbdaf73468f647a21a123a5b21a3a73632b33d98d18c499ab",
+        "24deded6f8a78b75758e277b796a3076c044a04eb178f02cf24d0e6fb7430d60",
+        "30a52d2c4f41221b20fe28c7ca67ec8ce60eb918e5a80b2549de3960090e7374",
+        "3a2e3c0bbe5c54f2c855b71e510f329ac0f15a8ffac92168c06cca3b998429d3",
+        "4229185d5d75b01082b3eeb0413bbf0a9f899087f82cbb46e0462e2bccba302c",
+        "59d8d0a4644c3d5e3dfb8d00c0a6341db03002907f6f695ba43b9d49aa24de04",
+        "d41d0402095ddd0e136881deaa20e8c76f9defa3dc84d3b9a68e024c3cbb69e9"
+      ]
     }
   ]
 }

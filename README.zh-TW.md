@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | 繁體中文
 
-[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | 命令 | 用途 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 根據平台連結取得作品資料和語音文字稿；自己的抖音作品可用抖音官方 CLI 免費提取，其餘需要外部服務憑證 |
+| [`/dbs-social-data`](skills/dbs-social-data/SKILL.md) | 主要查抖音：找同題爆款、翻帳號高讚作品、歸納評論、看低粉爆款榜、對比作品資料、查達人報價，也能從連結提取影片文字稿；需要外部服務憑證，自己的抖音作品可用官方 CLI 免費提取文字稿 |
 | [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 剪短口播中的長停頓，保留短換氣並同步剪輯影音 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 為本機影片劃分章節，產生可匯入剪輯軟體的導航條 |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 為口播影片找出口播之外的資訊，在畫面頂部做資訊動畫，匯出可疊加進剪映的透明影片（僅 macOS） |

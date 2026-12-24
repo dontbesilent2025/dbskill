@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""在本地隐蔽读取并保存 dbs-video-extract 的服务凭证。"""
+"""在本地隐蔽读取并保存 dbs-social-data 的服务凭证。"""
 
 from __future__ import annotations
 

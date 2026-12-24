@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | コマンド | 用途 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | プラットフォームのリンクから作品データと音声の文字起こしを取得する。自分の Douyin 作品は公式 Douyin CLI で無料取得でき、それ以外は外部サービスの認証情報が必要 |
+| [`/dbs-social-data`](skills/dbs-social-data/SKILL.md) | 主に Douyin 向け：同じテーマの人気投稿、アカウントの高評価投稿、コメントに多い質問、フォロワーの少ないアカウントの人気投稿を調べ、投稿データの比較、クリエイターの料金確認、リンクからの文字起こしもできる。外部サービスの認証情報が必要。自分の Douyin 作品の文字起こしは公式 Douyin CLI で無料 |
 | [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 話し声の短い息継ぎを残し、映像と音声の長い間を同時にカット |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | ローカル動画をチャプターに分け、編集ソフトに読み込めるナビゲーションバーを作る |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | トーク動画で語られていない情報を見つけ、画面上部の情報アニメーションにして、編集ソフトに重ねられる透過動画を書き出す（macOS のみ） |

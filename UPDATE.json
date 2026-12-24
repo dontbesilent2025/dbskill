@@ -1,5 +1,5 @@
 {
-  "version": "4.9.0",
-  "notice": "新增处理气口，自动剪短口播视频里的长停顿，保留短换气并同步裁剪画面和声音",
+  "version": "5.0.0",
+  "notice": "短视频信息提取升级并改名为「社媒数据查询」：能找同题爆款、拆账号、读评论、看榜单、比作品和评估达人",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }

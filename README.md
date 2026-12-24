@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.9.0-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.0.0-2563EB.svg?style=flat-square)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | 命令 | 用途 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 根据平台链接取得作品数据和语音文字稿；自己的抖音作品可用抖音官方 CLI 免费提取，其余需要外部服务凭证 |
+| [`/dbs-social-data`](skills/dbs-social-data/SKILL.md) | 主要查抖音：找同题爆款、翻账号高赞作品、归纳评论、看低粉爆款榜、对比作品数据、查达人报价，也能从链接提取视频文字稿；需要外部服务凭证，自己的抖音作品可用官方 CLI 免费提取文字稿 |
 | [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 剪短口播中的长停顿，保留短换气并同步裁剪音画 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 为本地视频划分章节，生成可导入剪辑软件的导航条 |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 为口播视频找出口播之外的信息，在画面顶部做信息动画，导出可叠加进剪映的透明视频（仅 macOS） |

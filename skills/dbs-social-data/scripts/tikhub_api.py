@@ -121,7 +121,7 @@ def find_api_key() -> str:
 
     if (
         sys.platform == "darwin"
-        and os.environ.get("DBS_VIDEO_EXTRACT_DISABLE_KEYCHAIN") != "1"
+        and "1" not in (os.environ.get("DBS_SOCIAL_DATA_DISABLE_KEYCHAIN"), os.environ.get("DBS_VIDEO_EXTRACT_DISABLE_KEYCHAIN"))
     ):
         try:
             result = subprocess.run(
@@ -199,7 +199,7 @@ def request_json(
         headers={
             "Accept": "application/json",
             "Authorization": f"Bearer {api_key}",
-            "User-Agent": "dbs-video-extract/1.0",
+            "User-Agent": "dbs-social-data/1.0",
         },
     )
     try:
@@ -275,7 +275,7 @@ def mcp_post(
         "Accept": "application/json, text/event-stream",
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
-        "User-Agent": "dbs-video-extract/1.0",
+        "User-Agent": "dbs-social-data/1.0",
     }
     if session_id:
         headers["Mcp-Session-Id"] = session_id
@@ -312,14 +312,13 @@ def mcp_initialize(api_key: str, timeout: float, platform: str = "douyin") -> st
             "params": {
                 "protocolVersion": MCP_PROTOCOL_VERSION,
                 "capabilities": {},
-                "clientInfo": {"name": "dbs-video-extract", "version": "1.0"},
+                "clientInfo": {"name": "dbs-social-data", "version": "1.0"},
             },
         },
         timeout,
         platform=platform,
     )
-    if not session_id:
-        raise TikHubError("MCP initialize 成功，但响应缺少 Mcp-Session-Id。")
+    # 服务商改为无会话模式后不再返回 Mcp-Session-Id；没有时后续请求不带这个请求头。
     if "error" in response:
         raise TikHubError(f"MCP initialize 失败：{response['error']}")
     mcp_post(
@@ -432,6 +431,8 @@ def resolve_douyin_url(url: str, timeout: float) -> str:
 def classify_douyin_url(resolved_url: str) -> tuple[str, str]:
     parsed = urllib.parse.urlparse(resolved_url)
     query = urllib.parse.parse_qs(parsed.query)
+    if re.fullmatch(r"\d+", (query.get("modal_id") or [""])[0]):
+        return "video", ""  # 网页版在主页或精选页里打开作品时，作品编号在 modal_id 里
     path_parts = [part for part in parsed.path.split("/") if part]
     sec_user_id = (query.get("sec_uid") or query.get("sec_user_id") or [""])[0]
     if "user" in path_parts:
@@ -537,6 +538,8 @@ def summarize_video_response(response: dict[str, Any]) -> dict[str, Any]:
         return {"ok": False, "code": response.get("code"), "response": response}
     author = item.get("author")
     statistics = item.get("statistics")
+    if isinstance(statistics, dict) and not statistics.get("play_count"):
+        statistics = {**statistics, "play_count": None}  # 作品详情不给真实播放量，0 不代表没人看
     return {
         "ok": True,
         "code": response.get("code"),

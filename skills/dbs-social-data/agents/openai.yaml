@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbs-social-data（社媒数据查询）"
+  short_description: "找同题爆款、拆账号、读评论、看榜单、评估达人，并提取视频数据和文字稿"
+  default_prompt: "使用 $dbs-social-data，帮我找这个选题在抖音上的爆款，并说明哪些值得参考。"

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.9.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 
 | 명령 | 용도 |
 | --- | --- |
-| [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | 플랫폼 링크로 작품 데이터와 음성 원고를 가져옵니다. 본인 Douyin 작품은 공식 Douyin CLI로 무료 추출할 수 있고, 그 외에는 외부 서비스 자격 증명이 필요합니다 |
+| [`/dbs-social-data`](skills/dbs-social-data/SKILL.md) | 주로 Douyin용: 같은 주제의 인기 게시물, 계정의 좋아요 상위 게시물, 댓글에 반복되는 질문, 팔로워가 적은 계정의 인기 게시물을 찾고, 게시물 데이터 비교, 크리에이터 단가 확인, 링크에서 영상 원고 추출도 합니다. 외부 서비스 자격 증명이 필요하며, 본인 Douyin 작품 원고는 공식 Douyin CLI로 무료 추출할 수 있습니다 |
 | [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) | 짧은 숨 고르기는 유지하고 긴 공백은 영상과 음성에서 함께 잘라냅니다 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | 로컬 영상을 장으로 나누고, 편집 소프트웨어에 가져올 수 있는 내비게이션 바를 만듭니다 |
 | [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | 토크 영상에서 말하지 않은 정보를 찾아 화면 상단 정보 애니메이션으로 만들고, 편집 소프트웨어에 겹칠 수 있는 투명 영상으로 내보냅니다 (macOS 전용) |
