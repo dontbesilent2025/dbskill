@@ -5,7 +5,7 @@
 CLAUDE_CODE_SESSION_ID，取不到时用 default。状态栏脚本按同一个编号读取。
 
 用法：
-  progress.py start "<任务名>" "子任务A:权重" "子任务B:权重" ...   # 权重可省略，默认平均
+  progress.py start "<任务名>" "子任务A:权重" "子任务B:权重" ...   # 串行时一个步骤一条；权重可省略，默认平均
   progress.py update "<子任务>" <百分比> ["一句话说明"]
   progress.py render [--heartbeat]      # 输出代码块进度条正文（不含 ``` 围栏）
   progress.py plan                      # 输出桌面版任务清单用的条目（JSON）
@@ -92,7 +92,7 @@ def cmd_start(args):
         tasks.append({"name": label or spec, "weight": weight, "pct": 0.0, "stage": "等待开始"})
     now = time.time()
     state = {"session": session_id(), "name": name, "tasks": tasks, "started": now,
-             "last_progress": now, "last_note": "已拆分并派出", "last_task": "", "last_render": 0,
+             "last_progress": now, "last_note": "已开始", "last_task": "", "last_render": 0,
              "finished": False}
     save(state)
     print(state_path())

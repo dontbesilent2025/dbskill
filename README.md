@@ -2,11 +2,11 @@
 
 简体中文 | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-5.0.0-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.1.0-2563EB.svg?style=flat-square)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE)
 
-**本次更新：** [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) 剪短口播中的长停顿，保留短换气并同步裁剪音画 · [MIT](skills/dbs-video-pause/LICENSE)
+**本次更新：** [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) 不能并行的任务也会从一开始就显示进度条，按步骤更新
 
 ## dbskill 是什么
 
@@ -185,7 +185,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 制作新的 Skill，或改进已有的 Skill |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | 把 Skill 安装到多个 Agent，并清理重复的入口 |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | 让 Agent 在电脑上操作网页和桌面 App，尽量在后台进行、不抢鼠标；缺工具时先说明再引导安装，付款、删除、发送前停下等你确认 |
-| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | 长任务太慢时，把剩下的活拆开交给多个子 Agent 同时做，并持续显示进度条，没进展也定时报一次 |
+| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | 长任务太慢时，持续显示进度条，环境支持时没进展也定时报一次；能拆开的活交给多个子 Agent 同时做，拆不开也照样按步骤显示进度 |
 
 ## 安装详情
 

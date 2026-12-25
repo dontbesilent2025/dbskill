@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.1.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) Shortens pauses in talking-head videos while keeping brief breaths and synchronized audio · [MIT](skills/dbs-video-pause/LICENSE)
+**This update:** [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) Shows progress bars from the start, step by step, even when a task cannot run in parallel
 
 ## What dbskill is
 
@@ -185,7 +185,7 @@ When a text sounds "too AI", first decide who will read it, then pick the Skill:
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | Makes a new Skill or improves an existing one |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Installs Skills into multiple Agents and cleans up duplicate entries |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Lets an Agent operate web pages and desktop apps on your computer, in the background where possible without taking over your mouse; explains and guides installation when a tool is missing, and stops for your confirmation before paying, deleting, or sending |
-| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | When a long task is slow, splits the remaining work across several sub-agents running at once and keeps showing progress bars, with a regular update even when nothing has changed |
+| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | When a long task is slow, keeps showing progress bars, with regular updates even when nothing has changed where the environment supports it; splits independent work across several sub-agents running at once, and still shows step-by-step progress when the work cannot be split |
 
 ## Installation details
 

@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-5.0.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-5.1.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** [`/dbs-video-pause`](skills/dbs-video-pause/SKILL.md) 話し声の短い息継ぎを残し、映像と音声の長い間を同時にカット · [MIT](skills/dbs-video-pause/LICENSE)
+**今回の更新：** [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) 並列化できないタスクでも、最初から進捗バーを表示し、手順ごとに更新
 
 ## dbskill とは
 
@@ -185,7 +185,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | [`/dbs-skill-maker`](skills/dbs-skill-maker/SKILL.md) | 新しい Skill を作る、または既存の Skill を改善する |
 | [`/dbs-install-skill`](skills/dbs-install-skill/SKILL.md) | Skill を複数の Agent にインストールし、重複した入口を整理する |
 | [`/dbs-computer-use`](skills/dbs-computer-use/SKILL.md) | Agent にパソコン上のウェブページやデスクトップアプリを操作させる。できるだけバックグラウンドで行い、マウスを奪わない。ツールがなければ説明してからインストールを案内し、支払い、削除、送信の前に止まって確認を求める |
-| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | 長いタスクが遅いとき、残りの作業を複数のサブ Agent に分けて同時に進め、進捗バーを表示し続ける。進展がなくても定期的に報告する |
+| [`/dbs-speed-up`](skills/dbs-speed-up/SKILL.md) | 長いタスクが遅いとき、進捗バーを表示し続け、対応環境では進展がなくても定期的に報告する。分けられる作業は複数のサブ Agent で同時に進め、分けられない場合も手順ごとに進捗を表示する |
 
 ## インストールの詳細
 
